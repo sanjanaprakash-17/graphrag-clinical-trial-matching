@@ -1,0 +1,61 @@
+id,nct,idx,text,polarity,entities,numeric,window
+1,NCT00953459,38,No prior treatment with sunitinib malate (SU011248) or other receptor tyrosine kinase,unknown,other; prior treatment; su011248; sunitinib malate,[],null
+2,NCT00115960,11,Hepatitis B surface antigen negative,inclusion,hepatiti b,[],null
+3,NCT02452736,4,The patient or legal representative has been informed of the nature of the trial and,inclusion,,[],null
+4,NCT02176655,11,least one year.,inclusion,,[],null
+5,NCT01987713,1,7~15years old child's caregiver,inclusion,caregiver; child,[],null
+6,NCT01218867,46,Patients receiving full dose anticoagulative therapy.,exclusion,,[],null
+7,NCT00870896,44,"Physician diagnosis of allergic, non-allergic rhinitis, or sinusitis",exclusion,allergic; diagnosi; non-allergic rhiniti; physician; sinusiti,[],null
+8,NCT00722254,0,> 18 years of age,inclusion,,[],null
+9,NCT03838874,16,"<50 units/m2 (if labs are available), currently on dialysis, or highly suspected",exclusion,dialysi,[],null
+10,NCT00189163,14,performed by both HOMA assessment and by euglycemic clamp technique and is considered,inclusion,assessment,[],null
+11,NCT00165620,44,Adverse Drug Reactions of Medicinal Products in Appendix 5).,exclusion,adverse drug reaction; appendix,[],null
+12,NCT00784758,59,Persons employed by or related to those employed by the investigative site (e.g.,exclusion,,[],null
+13,NCT01946880,38,Plasmapheresis or IV immunoglobulin within 12 weeks prior to randomization;,exclusion,12 week; immunoglobulin; plasmapheresi,[],"{""direction"": ""within"", ""value"": 12, ""unit"": ""week""}"
+14,NCT02076880,2,"Men or women receiving effective contraception, postmenopausal or sterile",inclusion,contraception; postmenopausal; women,[],null
+15,NCT04660201,67,"Essure(R) placement (permanent, non-surgical, non-hormonal sterilization) with",inclusion,,[],null
+16,NCT00130000,31,Participation in any other investigational drug trial or exposure to other,exclusion,exposure; investigational; other; participation,[],null
+17,NCT01766037,16,"Ulcers, bleeding lesions, or tumors discovered during endoscopic examination.",exclusion,bleeding; endoscopic examination; lesion; ulcer,[],null
+18,NCT03819569,0,Ages 18 - 95,inclusion,,[],null
+19,NCT01961466,0,patients who have been given information about the research,inclusion,information,[],null
+20,NCT04098250,65,must be started prior to or at the time of starting the run-in phase. Not being of,exclusion,time,[],null
+21,NCT02479295,6,patient's ability to understand the requirement of the study and/or comply with the,exclusion,,[],null
+22,NCT00004682,21,"Creatinine no great than ULN Neurology: No history of relevant chronic degenerative,",unknown,chronic,[],null
+23,NCT01414686,19,"Uncontrollable diabetes: diabetic coma, frequent insulin reactions",exclusion,coma; diabete; diabetic; insulin,[],null
+24,NCT03847194,5,Cognitively able to participate in intervention sessions and complete written,inclusion,intervention,[],null
+25,NCT03058783,13,clinically infected AD),exclusion,,[],null
+26,NCT02476409,15,Signed informed consent,inclusion,,[],null
+27,NCT01372358,22,should be excluded from the study.,exclusion,,[],null
+28,NCT01919177,32,Resting heart rate (HR) > 100 bpm.,exclusion,heart rate; resting,[],null
+29,NCT03027492,19,"elimination diet without wheat, cow's milk, egg, tomato, or chocolate.",inclusion,cow s milk; elimination diet; wheat,[],null
+30,NCT00867919,8,symptoms,exclusion,symptom,[],null
+31,NCT00775814,46,Participation in a clinical investigation within 30 days prior to enrolment in this,exclusion,clinical investigation; participation,[],"{""direction"": ""within"", ""value"": 30, ""unit"": ""day""}"
+32,NCT03443505,2,Body mass index (BMI) ≤ 35 kg/m2,inclusion,body mass index,[],null
+33,NCT00812838,4,Subjects with less than 1 year history of Peyronie's disease.,exclusion,peyronie s disease,"[{""attr"": ""subject with"", ""op"": ""<"", ""value"": 1.0, ""unit"": ""year""}]",null
+34,NCT03241940,121,CNS 2c: ≥ 10/µL RBCs; ≥ 5/µL WBCs and cytospin positive for blasts but,inclusion,,"[{""attr"": ""cns 2c"", ""op"": "">="", ""value"": 10.0, ""unit"": ""unknown""}]",null
+35,NCT03093961,50,analogue; or has a documented coagulopathy,exclusion,coagulopathy,[],null
+36,NCT02353026,10,Any severe or uncontrolled medical condition or other condition which could affect,exclusion,affect; other,[],null
+37,NCT00310479,6,Nonbiopsied lesion,exclusion,lesion,[],null
+38,NCT04197934,79,Cohorts:,inclusion,cohort,[],null
+39,NCT01083355,2,"Admitted to surgical, medical, or coronary critical care unit",inclusion,critical care,[],null
+40,NCT03428750,41,Requires the following concomitant medications before or during participation in the,exclusion,medication; participation,[],null
+41,NCT00642616,37,"anticholinergic agents, or the combination of the 2, by ≥6 puffs or ≥3 nebulizer",exclusion,,"[{""attr"": ""by"", ""op"": "">="", ""value"": 6.0, ""unit"": ""unknown""}, {""attr"": ""puff or"", ""op"": "">="", ""value"": 3.0, ""unit"": ""unknown""}]",null
+42,NCT02621996,16,Necrotizing enterocolitis at the time of examination;,exclusion,necrotizing enterocoliti; time,[],null
+43,NCT03272399,12,Meets Internation Classification of Headache Disorders-version III (ICHD-III) criteria,inclusion,headache,[],null
+44,NCT01707914,0,Subject,inclusion,,[],null
+45,NCT00557388,6,Female,exclusion,female,[],null
+46,NCT00336063,25,and men must agree to use adequate contraception (hormonal or barrier method of birth,inclusion,birth; contraception,[],null
+47,NCT02029859,3,Signed consentment,inclusion,,[],null
+48,NCT02586402,23,significant symptom within 6 months prior to randomization (e.g. myocardial,exclusion,symptom,[],"{""direction"": ""within"", ""value"": 6, ""unit"": ""month""}"
+49,NCT00651768,2,Required and received treatment with inhaled corticosteroids within the timeframe and,inclusion,inhaled corticosteroid,[],null
+50,NCT02078245,0,10 fold higher risk to develop pancreatic cancer,inclusion,pancreatic cancer,[],null
+51,NCT00856388,97,"DRB1 and DQ loci, comprising 10 possible alleles, will be typed routinely for all",inclusion,,[],null
+52,NCT03446612,76,oral antibiotics are allowed.,exclusion,antibiotic,[],null
+53,NCT02477644,20,I-5. Patient must have received prior to randomization a minimum of 3 cycles of bevacizumab,inclusion,bevacizumab,"[{""attr"": ""ve received prior to randomization a"", ""op"": "">="", ""value"": 3.0, ""unit"": ""unknown""}]",null
+54,NCT04141696,40,because of the high risk for ketamine to exacerbate symptoms including hallucinations;,inclusion,hallucination; high risk; ketamine; symptom,[],null
+55,NCT03302910,13,Acute coronary syndrome (e.g. EKG changes consistent with ischemia or troponin,unknown,acute coronary syndrome; ischemia; troponin,[],null
+56,NCT01437397,26,Any respiratory tract infection (including the upper respiratory tract) or COPD,exclusion,chronic obstructive pulmonary disease; pulmonary; respiratory; respiratory tract infection,[],null
+57,NCT03345134,78,and test positive with the PPD test before treatment should have active tuberculosis,exclusion,active; active tuberculosi,[],null
+58,NCT03205995,22,allowed).,exclusion,,[],null
+59,NCT01862900,2,stereotactic body radiation,inclusion,stereotactic body radiation,[],null
+60,NCT02378350,33,Subjects who are unwilling or unable to fully comply with the visits and assessments,exclusion,assessment,[],null

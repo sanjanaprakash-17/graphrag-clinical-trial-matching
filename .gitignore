@@ -1,0 +1,14 @@
+# Large or downloadable data (see data/README.md for how to obtain / regenerate)
+data/raw/
+data/processed/
+# Python / tooling
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+# Build leftovers
+dist/
+report/_*.pdf
+report/_preview/
+report/Dissertation.html

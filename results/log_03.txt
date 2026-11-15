@@ -1,0 +1,9 @@
+Graph: {'trials': 46162, 'criteria': 1101898, 'entity_nodes': 88825, 'entity_trial_edges': 1591971} (13s to build)
+                         ndcg@10    P@10     P@5  P@10_relaxed  recall@100  latency_s
+system                                                                               
+bm25                      0.4214  0.2240  0.2373        0.5893      0.2181     0.1496
+dense                     0.4363  0.2853  0.3147        0.5533      0.2719     0.2062
+bm25_dense_rrf            0.4778  0.2760  0.2800        0.6493      0.2773     0.3559
+graph_only                0.1588  0.1160  0.1307        0.2040      0.1580     1.0302
+hybrid_graphrag           0.4001  0.2720  0.3200        0.4720      0.2657     1.2302
+hybrid_bm25_dense_graph   0.5077  0.3133  0.3333        0.6707      0.2852     1.3902

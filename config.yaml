@@ -1,0 +1,27 @@
+# Single source of truth for all experiment settings (reproducibility).
+seed: 42
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  topics: data/raw/topics2021.xml
+  qrels: data/raw/qrels2021.txt
+  trials_zip_glob: "data/raw/ClinicalTrials.2021-04-27.part*.zip"
+corpus:
+  # All trials with at least one judgement for any topic, plus random distractors.
+  n_distractors: 20000
+dense:
+  model: sentence-transformers/all-MiniLM-L6-v2
+  chunk_words: 200
+  chunk_overlap: 40
+generation:
+  # Free local model (no API key). 1.5B was too slow on a 4 GB GTX 1650 (~55 s/answer vs ~14 s).
+  model: Qwen/Qwen2.5-0.5B-Instruct
+  max_new_tokens: 160
+  greedy: true
+retrieval:
+  top_k: 100          # ranked list depth for nDCG/P@k
+  context_budget_tokens: 4000
+fusion:
+  rrf_k: 60
+  w_dense: 0.5
+  w_graph: 0.5

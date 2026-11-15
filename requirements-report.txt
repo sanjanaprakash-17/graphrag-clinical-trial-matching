@@ -1,0 +1,6 @@
+# Only needed to rebuild the figures and the PDF (report/make_figures.py, report/build_pdf.py)
+matplotlib==3.8.2
+Markdown==3.7
+reportlab==5.1.0
+pypdf==7.1.0
+# build_pdf.py also needs Microsoft Edge or Google Chrome installed (used in headless mode to print the PDF)

@@ -1,0 +1,36 @@
+{
+  "dense_graph": {
+    "heldout_tuned_mean_ndcg": 0.4487923084805261,
+    "default_mean_ndcg": 0.39970692081131537,
+    "mean_difference": 0.0490853876692108,
+    "wilcoxon_p": 0.0053607447341131554,
+    "baseline": "dense",
+    "baseline_mean_ndcg": 0.4362534593486572,
+    "tuned_vs_baseline_mean_diff": 0.012538849131868925,
+    "tuned_vs_baseline_wilcoxon_p": 0.21115740770310942,
+    "tuned_vs_baseline_randomisation_p": 0.4222057779422206,
+    "tuned_wins_ties_losses_vs_baseline": [
+      36,
+      17,
+      22
+    ],
+    "grid_size": 12
+  },
+  "three_way": {
+    "heldout_tuned_mean_ndcg": 0.5062807533400953,
+    "default_mean_ndcg": 0.5074847667493215,
+    "mean_difference": -0.0012040134092263048,
+    "wilcoxon_p": 0.7337773159028691,
+    "baseline": "bm25_dense_rrf",
+    "baseline_mean_ndcg": 0.47775160523612015,
+    "tuned_vs_baseline_mean_diff": 0.02852914810397502,
+    "tuned_vs_baseline_wilcoxon_p": 0.02128428499325135,
+    "tuned_vs_baseline_randomisation_p": 0.01922980770192298,
+    "tuned_wins_ties_losses_vs_baseline": [
+      36,
+      9,
+      30
+    ],
+    "grid_size": 10
+  }
+}

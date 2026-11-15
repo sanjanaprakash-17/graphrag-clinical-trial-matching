@@ -1,0 +1,8 @@
+                 system       baseline  n_topics  mean_diff  p_randomisation  p_paired_t  p_wilcoxon_BH  p_randomisation_BH  p_paired_t_BH  sig_wilcoxon  sig_randomisation  sig_t
+        hybrid_graphrag          dense        75    -0.0362           0.1274      0.1278         0.1359              0.1487         0.1491         False              False  False
+        hybrid_graphrag           bm25        75    -0.0214           0.5377      0.5369         0.5625              0.5377         0.5369         False              False  False
+        hybrid_graphrag bm25_dense_rrf        75    -0.0777           0.0079      0.0077         0.0151              0.0161         0.0177          True               True   True
+hybrid_bm25_dense_graph          dense        75     0.0714           0.0009      0.0010         0.0022              0.0031         0.0035          True               True   True
+hybrid_bm25_dense_graph bm25_dense_rrf        75     0.0299           0.0092      0.0101         0.0035              0.0161         0.0177          True               True   True
+             graph_only          dense        75    -0.2775           0.0000      0.0000         0.0000              0.0001         0.0000          True               True   True
+         bm25_dense_rrf          dense        75     0.0415           0.0472      0.0459         0.0502              0.0661         0.0643         False              False  False

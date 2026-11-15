@@ -1,0 +1,9 @@
+{
+ "n_with_cond": 75,
+ "n_with_age": 73,
+ "n_with_sex": 75,
+ "n_with_gene": 2,
+ "median_conds": 10,
+ "mean_elig": 74.26666666666667,
+ "mean_excl": 80.25333333333333
+}

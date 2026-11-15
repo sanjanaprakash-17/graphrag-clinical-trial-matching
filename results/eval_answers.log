@@ -1,0 +1,12 @@
+75 topics, 300 answers
+system                    bm25_dense_rrf      dense  hybrid_bm25_dense_graph  hybrid_graphrag
+context_recall                    0.0678     0.0733                   0.0793           0.0803
+context_precision                 0.2692     0.2600                   0.2978           0.2578
+answer_precision                  0.3289     0.3456                   0.3871           0.3280
+answer_precision_relaxed          0.6942     0.6587                   0.6807           0.5560
+citation_validity                 1.0000     1.0000                   1.0000           1.0000
+n_answer_ids                      2.3867     1.8533                   2.3600           2.1467
+prompt_tokens                  3806.4000  3805.4267                3808.2133        3813.2133
+completion_tokens               146.5067   151.2400                 148.5333         150.5200
+gen_latency_s                    24.8270    25.4921                  25.1279          25.2829
+faithfulness                      0.2358     0.3600                   0.2749           0.3204

@@ -1,0 +1,30 @@
+{
+  "n_criteria": 60,
+  "segmentation_ok_rate": 0.6666666666666666,
+  "entity": {
+    "TP": 45,
+    "FP": 37,
+    "FN": 11,
+    "precision": 0.549,
+    "recall": 0.804,
+    "f1": 0.652
+  },
+  "numeric": {
+    "gold": 12,
+    "correct": 5,
+    "recall": 0.417,
+    "precision": 1.0
+  },
+  "window": {
+    "gold": 3,
+    "correct": 3
+  },
+  "polarity_unknown_rate": 0.05,
+  "annotator": "single annotator, AI-assisted; clinician check recommended",
+  "dominant_errors": [
+    "generic words matched by the corpus-derived lexicon (e.g. 'other', 'participation', 'time')",
+    "line-based splitting breaks multi-line criteria into fragments (33% of sampled criteria)",
+    "comparison regex misses ages ('> 18 years', 'Ages 18 - 95') and names containing parentheses",
+    "negated inclusion statements ('No prior treatment with X') are not inverted"
+  ]
+}

@@ -1,0 +1,8 @@
+v2 graph: {'trials': 46162, 'criteria': 660077, 'entity_nodes': 89121, 'entity_trial_edges': 1390197}
+                                                    ndcg@10    P@10     P@5  P@10_relaxed  recall@100  delta_ndcg_vs_v1  wilcoxon_p_vs_v1
+system                                                                                                                                   
+graph_only_v2                                        0.1574  0.1213  0.1200        0.1973      0.1650           -0.0014            0.5728
+hybrid_graphrag_v2                                   0.4029  0.2773  0.3120        0.4813      0.2618            0.0029            0.8884
+hybrid_bm25_dense_graph_v2                           0.4990  0.3027  0.3200        0.6640      0.2848           -0.0087            0.1833
+graph_only [v2 - exclusion conflicts]                0.1649  0.1227  0.1307        0.2053      0.1790               NaN               NaN
+hybrid_bm25_dense_graph [v2 - exclusion conflicts]   0.5044  0.3080  0.3360        0.6760      0.2823               NaN               NaN
