@@ -8,7 +8,7 @@
 
 **RQ3: what explains the behaviour of the graph?** Four things. Extraction quality: precision is about {{ent_p}}, patient profiles contain a median of {{median_conds}} "conditions" including findings such as "heart rate", and about a third of sampled criteria are broken into fragments. Scoring: the eligibility-aware terms (age and sex filter, inclusion matches, missing-attribute penalty) help, but the exclusion-conflict term does not, because with noisy entities a conflict is often a false alarm. Coverage: when the main disease is not recognised, or no gene or variant is present, the graph has little to work with. Fusion: performance collapses when the graph is weighted as heavily as the other rankings combined. The corrected extractor did not change the results, so fixing the three most frequent error types is not enough; the remaining gap is a limit of rule-based extraction from this kind of text.
 
-**RQ4: do retrieval differences carry through to answers?** Only weakly. The three-way hybrid gave the highest context precision and strict answer precision, and its context precision was significantly higher in unadjusted tests, but answer precision and faithfulness did not differ significantly. A 0.5-billion-parameter generator, a context of about {{mean_ctx}} trials and an answer naming about two trials leave little room for retrieval quality to show.
+**RQ4: do retrieval differences carry through to answers?** Only weakly. The three-way hybrid gave the highest context precision and strict answer precision, and its context precision was significantly higher in unadjusted tests, but answer precision and faithfulness did not differ significantly. A 0.5-billion-parameter generator, a context of about {{mean_ctx}} trials and answers naming about two trials leave little room for retrieval quality to show.
 
 ## 6.2 Interpretation
 
@@ -34,4 +34,4 @@ The findings agree with the warning that the quality of a healthcare graph is li
 
 ## 6.5 Practical implications
 
-The results do not justify replacing text retrieval with a graph, nor ignoring graphs. A team building a trial-matching tool should start with hybrid lexical and neural retrieval, add structured eligibility signals as a minority component, and invest in extraction quality before expecting those signals to carry weight. The system built here is a research prototype and is not suitable for clinical use.
+The results do not justify replacing text retrieval with a graph, nor ignoring graphs. A trial-matching tool should start with hybrid lexical and neural retrieval, add structured eligibility signals as a minority component, and invest in extraction quality before expecting them to carry weight. The system built here is a research prototype, not suitable for clinical use.

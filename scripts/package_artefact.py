@@ -11,7 +11,7 @@ OUT = ROOT / "dist" / "graphrag-trial-matching-artefact.zip"
 TOP_FILES = ["README.md", "config.yaml", "requirements.txt", "requirements-report.txt", ".gitignore"]
 TOP_DIRS = ["src", "scripts", "tests", "results", "pictures", "report", "data"]
 SKIP_PARTS = {"__pycache__", ".pytest_cache", "_preview", "raw", "processed"}
-SKIP_NAMES = {"Dissertation.html", "_raw.pdf", "_num.pdf", "_chain_done.txt"}
+SKIP_NAMES = {"MARKS_RISK_REPORT.md", "Dissertation.html", "_raw.pdf", "_num.pdf", "_chain_done.txt"}
 
 
 def wanted(p: Path) -> bool:

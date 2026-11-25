@@ -6,7 +6,7 @@
 
 **Criterion-level reasoning on the top results.** The graph could shortlist trials, with a stronger language model judging each criterion for the shortlist, as in recent work on language-model trial matching [@jin2024]. This limits the cost of an expensive model to a few trials and uses the graph where it is strongest, as a structured filter on eligibility.
 
-**Full collection and larger models.** The experiments should be repeated on the full collection of 375,580 trials, which needs more memory and compute, and with a larger generator and a language-model judge for faithfulness, so that answer-level conclusions are not limited by a 0.5-billion-parameter model.
+**Full collection and larger models.** Repeat the experiments on the full 375,580-trial collection, with a larger generator and a language-model judge for faithfulness, so that answer-level conclusions are not limited by a 0.5-billion-parameter model.
 
 **Clinical validation.** A clinician or second annotator should check a larger sample of extracted criteria and of retrieved trials, giving agreement figures and a view of whether the rankings would be useful in practice.
 
