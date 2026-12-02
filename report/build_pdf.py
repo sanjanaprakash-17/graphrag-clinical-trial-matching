@@ -47,10 +47,10 @@ code { font-family: Consolas, 'Courier New', monospace; font-size: 9.5pt; }
 figure { margin: 8pt 0 10pt; page-break-inside: avoid; }
 figcaption { font-size: 9.5pt; font-style: italic; text-align: center; color: #333; margin-top: 2pt; }
 mark { background: #fff2a8; padding: 0 2px; }
-.cover { text-align: center; page-break-after: always; padding-top: 24mm; }
+.cover { text-align: center; page-break-after: always; padding-top: 8mm; }
 .cover h1 { font-size: 22pt; border: none; page-break-before: avoid; margin-bottom: 8pt; }
-.cover .sub { font-size: 14pt; margin-bottom: 36mm; color: #333; }
-.cover table { width: 80%; margin: 0 auto 30mm; font-size: 11pt; }
+.cover .sub { font-size: 14pt; margin-bottom: 8mm; color: #333; }
+.cover table { width: 80%; margin: 0 auto 12mm; font-size: 11pt; }
 .cover td { border: none; padding: 4pt 8pt; text-align: left; }
 .cover td:first-child { font-weight: bold; width: 38%; }
 .toc p { margin: 0 0 3pt; text-align: left; }
@@ -154,8 +154,8 @@ def build_html(pages: dict | None) -> str:
     body = []
     # cover
     logo = (HERE / "figures" / "logo.jpeg").as_uri()
-    cover = f"""<div class="cover"><img src="{logo}" style="width:62mm;margin:0 auto 18mm;display:block"><h1>{TITLE}</h1><div class="sub">{SUBTITLE}</div>
-<div style="font-style:italic;margin-bottom:14mm">MSc Artificial Intelligence and Computer Science: Dissertation (AE2)</div>
+    cover = f"""<div class="cover"><img src="{logo}" style="width:62mm;margin:0 auto 10mm;display:block"><h1>{TITLE}</h1><div class="sub">{SUBTITLE}</div>
+<div style="font-style:italic;margin-bottom:8mm">MSc Artificial Intelligence and Computer Science: Dissertation (AE2)</div>
 <table>
 <tr><td>Student Name</td><td>Sanjana Prakash</td></tr>
 <tr><td>Student ID</td><td>3157230</td></tr>

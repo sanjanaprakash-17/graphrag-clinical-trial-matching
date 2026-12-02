@@ -43,7 +43,7 @@ Table 7.2 lists the risks in the proposal, with the impact, likelihood and mitig
 
 ## 7.3 Tools, version control and governance
 
-Development used Python with PyTorch, Sentence-Transformers, SciPy and pytest, one configuration file with a fixed seed, and numbered scripts with 30 unit tests. A Git repository was created only after the main experiments, so its history does not show the earlier development; dated file evidence is given in Appendix J instead. Before the extractor was changed, a full copy of the project was saved as a backup. Committing from the first day would have given a verifiable history, and this was a weakness.
+The code is in the GitHub repository https://github.com/sanjanaprakash-17/graphrag-clinical-trial-matching. Development used Python with PyTorch, Sentence-Transformers, SciPy and pytest, one configuration file with a fixed seed, and numbered scripts with 30 unit tests. A Git repository was created only after the main experiments, so its history does not show the earlier development; dated file evidence is given in Appendix J instead. Before the extractor was changed, a full copy of the project was saved as a backup. Committing from the first day would have given a verifiable history, and this was a weakness.
 
 ## 7.4 Ethics and data governance
 

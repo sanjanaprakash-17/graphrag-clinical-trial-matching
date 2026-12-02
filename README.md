@@ -79,8 +79,3 @@ All settings are in `config.yaml` (seed 42). To rebuild the report PDF: `pip ins
 Single-annotator extraction validation; small local generator; corpus subset; the graph scoring was revised once after the first
 results (no separate held-out topic set; a cross-validated check of the fusion weights is provided); Neo4j export not loaded
 into a running database.
-
-## Presentation
-`presentation/Dissertation_Presentation.pptx` (interactive slides: menu, Home/Back/Next buttons, clickable question menu with backup slides) and `presentation/Presenter_Script.docx` / `.pdf` (what to say on each slide).
-
-`Dissertation_editable.docx` is the same report as `Dissertation.pdf` in an editable Word format (built by `report/build_docx.py`).

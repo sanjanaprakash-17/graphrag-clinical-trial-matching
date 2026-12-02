@@ -2,7 +2,7 @@
 
 ## Appendix A. Reproduction guide
 
-The artefact is a folder containing `src/` (library code), `scripts/` (numbered experiment steps), `tests/`, `config.yaml`, `requirements.txt`, `README.md`, `results/`, `pictures/` and `report/`. To check the work without any data, install the requirements and run the unit tests and `report/verify_report.py`. To reproduce the full results, place the TREC Clinical Trials 2021 topics, relevance judgements and the five ClinicalTrials.gov archive files of 27 April 2021 in `data/raw/` (see `data/README.md`) and run the scripts in order:
+The artefact is published in the GitHub repository https://github.com/sanjanaprakash-17/graphrag-clinical-trial-matching. It contains `src/` (library code), `scripts/` (numbered experiment steps), `tests/`, `config.yaml`, `requirements.txt`, `README.md`, `results/`, `pictures/` and `report/`. To check the work without any data, install the requirements and run the unit tests and `report/verify_report.py`. To reproduce the full results, place the TREC Clinical Trials 2021 topics, relevance judgements and the five ClinicalTrials.gov archive files of 27 April 2021 in `data/raw/` (see `data/README.md`) and run the scripts in order:
 
 ```
 pip install -r requirements.txt
@@ -41,7 +41,7 @@ Windows 11; Python 3.12.1; NVIDIA GeForce GTX 1650 (4 GB); PyTorch 2.5.1 (CUDA 1
 
 ## Appendix D. Artefact access
 
-The final project is stored in the folder named Dissertation_Final, which is also published in the GitHub repository https://github.com/sanjanaprakash-17/graphrag-clinical-trial-matching.
+The final project is available in the GitHub repository: https://github.com/sanjanaprakash-17/graphrag-clinical-trial-matching
 
 ## Appendix E. Word count statement
 

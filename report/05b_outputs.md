@@ -28,4 +28,4 @@ The quick check needs no data and no GPU: install the requirements, run the unit
 
 ## 5.5 Availability and limitations
 
-The code and results are in the folder named Dissertation_Final, which is submitted with this report and published at https://github.com/sanjanaprakash-17/graphrag-clinical-trial-matching. Large input data and caches are not included and are obtained or regenerated as described in data/README.md. The artefact is a research prototype for evaluating retrieval; its extractor is rule-based and limited (Section 4.7) and the generator is small, so the answers must not be used for patient care.
+The code and results are available in the GitHub repository https://github.com/sanjanaprakash-17/graphrag-clinical-trial-matching. Large input data and caches are not included and are obtained or regenerated as described in data/README.md. The artefact is a research prototype for evaluating retrieval; its extractor is rule-based and limited (Section 4.7) and the generator is small, so the answers must not be used for patient care.
