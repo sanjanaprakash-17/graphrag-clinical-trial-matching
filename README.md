@@ -1,6 +1,6 @@
 # Hybrid graph + vector retrieval vs vector-RAG for clinical trial matching (TREC CT 2021)
 
-MSc dissertation artefact (LDSCI7237). A controlled comparison of six retrieval systems on the official TREC Clinical
+MSc dissertation artefact (LDSCI7237). Repository: https://github.com/sanjanaprakash-17/graphrag-clinical-trial-matching A controlled comparison of six retrieval systems on the official TREC Clinical
 Trials 2021 track (75 topics, official graded relevance judgements), with answer generation under a fixed context budget.
 
 > Research prototype for information-retrieval evaluation only. Not a clinical decision-support tool.
@@ -40,6 +40,8 @@ python scripts/08_ablation.py            # scoring-component ablation
 python scripts/09_extractor_v2.py        # corrected extractor robustness check (results/v2/)
 python scripts/10_sensitivity_cv.py      # fusion-weight sensitivity + 5-fold cross-validation
 python scripts/11_robustness_tests.py    # randomisation and paired t-tests
+python scripts/12_fusion_fine_grid.py    # fine fusion-weight grid + why performance drops
+python scripts/13_scoring_weight_cv.py   # cross-validation of the hand-set scoring weights
 python scripts/05b_export_neo4j.py       # optional: CSV + Cypher export of the graph for Neo4j
 ```
 All settings are in `config.yaml` (seed 42). To rebuild the report PDF: `pip install -r requirements-report.txt`, then
@@ -77,3 +79,6 @@ All settings are in `config.yaml` (seed 42). To rebuild the report PDF: `pip ins
 Single-annotator extraction validation; small local generator; corpus subset; the graph scoring was revised once after the first
 results (no separate held-out topic set; a cross-validated check of the fusion weights is provided); Neo4j export not loaded
 into a running database.
+
+## Presentation
+`presentation/Dissertation_Presentation.pptx` (interactive slides: menu, Home/Back/Next buttons, clickable question menu with backup slides) and `presentation/Presenter_Script.docx` / `.pdf` (what to say on each slide).

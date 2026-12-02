@@ -47,8 +47,8 @@ code { font-family: Consolas, 'Courier New', monospace; font-size: 9.5pt; }
 figure { margin: 8pt 0 10pt; page-break-inside: avoid; }
 figcaption { font-size: 9.5pt; font-style: italic; text-align: center; color: #333; margin-top: 2pt; }
 mark { background: #fff2a8; padding: 0 2px; }
-.cover { text-align: center; page-break-after: always; padding-top: 40mm; }
-.cover h1 { font-size: 24pt; border: none; page-break-before: avoid; margin-bottom: 8pt; }
+.cover { text-align: center; page-break-after: always; padding-top: 24mm; }
+.cover h1 { font-size: 22pt; border: none; page-break-before: avoid; margin-bottom: 8pt; }
 .cover .sub { font-size: 14pt; margin-bottom: 36mm; color: #333; }
 .cover table { width: 80%; margin: 0 auto 30mm; font-size: 11pt; }
 .cover td { border: none; padding: 4pt 8pt; text-align: left; }
@@ -125,9 +125,6 @@ def body_counts() -> tuple[int, int]:
 def to_html(md_text: str) -> str:
     h = markdown.markdown(md_text, extensions=["tables", "fenced_code", "sane_lists"])
     parts = re.split(r"(<pre>.*?</pre>)", h, flags=re.S)
-    for i, p in enumerate(parts):
-        if not p.startswith("<pre>"):
-            parts[i] = re.sub(r"\[(?![\d, \u2013\-]+\])([^\]\n<]{3,}?)\]", r"<mark>[\1]</mark>", p)
     out = "".join(parts)
     # figures: <p><img alt="caption" src="..."></p>  ->  <figure><img><figcaption>caption</figcaption></figure>
     out = re.sub(r'<p><img alt="([^"]*)" src="([^"]*)"\s*/?></p>',
@@ -156,26 +153,24 @@ def build_html(pages: dict | None) -> str:
     toc: list = []
     body = []
     # cover
-    cover = f"""<div class="cover"><h1>{TITLE}</h1><div class="sub">{SUBTITLE}</div>
+    logo = (HERE / "figures" / "logo.jpeg").as_uri()
+    cover = f"""<div class="cover"><img src="{logo}" style="width:62mm;margin:0 auto 18mm;display:block"><h1>{TITLE}</h1><div class="sub">{SUBTITLE}</div>
+<div style="font-style:italic;margin-bottom:14mm">MSc Artificial Intelligence and Computer Science: Dissertation (AE2)</div>
 <table>
-<tr><td>Student name</td><td>Sanjana Prakash</td></tr>
-<tr><td>Candidate ID</td><td>03157230</td></tr>
-<tr><td>Programme</td><td><mark>[MSc programme title]</mark></td></tr>
-<tr><td>Module</td><td>LDSCI7237 Artificial Intelligence Dissertation Project</td></tr>
-<tr><td>Supervisor</td><td><mark>[Supervisor name]</mark></td></tr>
-<tr><td>Submission date</td><td><mark>[Submission date]</mark> (deadline 4 December 2026, 1 pm GMT)</td></tr>
+<tr><td>Student Name</td><td>Sanjana Prakash</td></tr>
+<tr><td>Student ID</td><td>3157230</td></tr>
+<tr><td>Programme</td><td>MSc Artificial Intelligence and Computer Science</td></tr>
+<tr><td>Module</td><td>LDSCI7237 (AI Dissertation Project)</td></tr>
+<tr><td>Supervisor</td><td>Dr. Waleed Iqbal</td></tr>
+<tr><td>Submission Date</td><td>04 December 2026</td></tr>
 </table>
-<div>Northeastern University London</div></div>"""
+<div>Faculty of Computing, Mathematics, Engineering and Natural Sciences<br>Northeastern University London</div><div style="margin-top:6mm">December 2026</div></div>"""
     body.append(cover)
-    decl = """<h1 class="nobreak">Declaration</h1>
-<p>I declare that this dissertation is my own work. All external sources, datasets, software libraries and prior research used or referred to have been acknowledged and cited.</p>
-<p>Every quantitative result reported in this dissertation was produced by running the accompanying software artefact on the public TREC Clinical Trials 2021 data; no result has been fabricated, estimated or copied from another study. The data used are public and contain no real patient records.</p>
-<p>The assessment brief permits the use of AI. <mark>[Edit this statement so that it accurately describes your own use: for example, "Generative AI (Claude, Anthropic) was used to help write and debug code, draft and edit text, and review the extraction validation sample. I have reviewed, tested and edited all material and I am responsible for the content."]</mark></p>
-<p>Signed: <mark>[signature / name]</mark> &nbsp;&nbsp; Date: <mark>[date]</mark></p>"""
+    decl = '<h1 class="nobreak">Declaration</h1>' + to_html(render_facts((HERE / "00_declaration.md").read_text(encoding="utf-8"))) + "<p>Signed: Sanjana Prakash &nbsp;&nbsp;&nbsp; Date: December 2026</p>"
     body.append(decl)
     abstract = to_html(render_facts((HERE / "00_abstract.md").read_text(encoding="utf-8")))
     body.append('<h1>Abstract</h1>' + abstract)
-    body.append('<h1>Acknowledgements</h1><p><mark>[Write your own acknowledgements, for example thanking your supervisor and anyone who helped.]</mark></p>')
+    body.append('<h1>Acknowledgements</h1>' + to_html(render_facts((HERE / "00_acknowledgements.md").read_text(encoding="utf-8"))))
     # TOC placeholder
     body.append("@@TOC@@")
     for f in CHAPTERS:

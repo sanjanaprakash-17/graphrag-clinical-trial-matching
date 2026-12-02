@@ -10,8 +10,8 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "dist" / "graphrag-trial-matching-artefact.zip"
 TOP_FILES = ["README.md", "config.yaml", "requirements.txt", "requirements-report.txt", ".gitignore"]
 TOP_DIRS = ["src", "scripts", "tests", "results", "pictures", "report", "data"]
-SKIP_PARTS = {"__pycache__", ".pytest_cache", "_preview", "raw", "processed"}
-SKIP_NAMES = {"MARKS_RISK_REPORT.md", "Dissertation.html", "_raw.pdf", "_num.pdf", "_chain_done.txt"}
+SKIP_PARTS = {"__pycache__", ".pytest_cache", "_preview", "_my_original", "raw", "processed"}
+SKIP_NAMES = {"user_import.py", "build_final_md.py", "final_text.py", "trim_text.py", "update_refs.py", "MARKS_RISK_REPORT.md", "Dissertation.html", "_raw.pdf", "_num.pdf", "_chain_done.txt"}
 
 
 def wanted(p: Path) -> bool:

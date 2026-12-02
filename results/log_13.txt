@@ -1,0 +1,68 @@
+{'w_demographic': 1.5, 'w_missing': 0.25, 'w_match': 0.5, 'graph_only_ndcg@10': 0.14212158065714636, 'hybrid_ndcg@10': 0.49747337949234455}
+{'w_demographic': 1.5, 'w_missing': 0.25, 'w_match': 1.0, 'graph_only_ndcg@10': 0.14205967297214783, 'hybrid_ndcg@10': 0.5043891344086222}
+{'w_demographic': 1.5, 'w_missing': 0.25, 'w_match': 2.0, 'graph_only_ndcg@10': 0.13165732721221043, 'hybrid_ndcg@10': 0.5018918420204191}
+{'w_demographic': 1.5, 'w_missing': 0.5, 'w_match': 0.5, 'graph_only_ndcg@10': 0.14946888975297312, 'hybrid_ndcg@10': 0.5068787953787596}
+{'w_demographic': 1.5, 'w_missing': 0.5, 'w_match': 1.0, 'graph_only_ndcg@10': 0.15357371421026583, 'hybrid_ndcg@10': 0.5065141241848938}
+{'w_demographic': 1.5, 'w_missing': 0.5, 'w_match': 2.0, 'graph_only_ndcg@10': 0.14058095928365996, 'hybrid_ndcg@10': 0.5072604547325777}
+{'w_demographic': 1.5, 'w_missing': 1.0, 'w_match': 0.5, 'graph_only_ndcg@10': 0.16358543866593384, 'hybrid_ndcg@10': 0.5057105615001071}
+{'w_demographic': 1.5, 'w_missing': 1.0, 'w_match': 1.0, 'graph_only_ndcg@10': 0.16536211129632847, 'hybrid_ndcg@10': 0.5102701812004669}
+{'w_demographic': 1.5, 'w_missing': 1.0, 'w_match': 2.0, 'graph_only_ndcg@10': 0.14921026697050274, 'hybrid_ndcg@10': 0.5101035872614131}
+{'w_demographic': 3.0, 'w_missing': 0.25, 'w_match': 0.5, 'graph_only_ndcg@10': 0.14658639793054376, 'hybrid_ndcg@10': 0.4996286108892585}
+{'w_demographic': 3.0, 'w_missing': 0.25, 'w_match': 1.0, 'graph_only_ndcg@10': 0.1518134950994209, 'hybrid_ndcg@10': 0.5088518798989728}
+{'w_demographic': 3.0, 'w_missing': 0.25, 'w_match': 2.0, 'graph_only_ndcg@10': 0.1365829929452088, 'hybrid_ndcg@10': 0.5067785510820592}
+{'w_demographic': 3.0, 'w_missing': 0.5, 'w_match': 0.5, 'graph_only_ndcg@10': 0.15315388275450068, 'hybrid_ndcg@10': 0.5084534133309363}
+{'w_demographic': 3.0, 'w_missing': 0.5, 'w_match': 1.0, 'graph_only_ndcg@10': 0.15879443483154027, 'hybrid_ndcg@10': 0.5077012182979295}
+{'w_demographic': 3.0, 'w_missing': 0.5, 'w_match': 2.0, 'graph_only_ndcg@10': 0.14653138455088666, 'hybrid_ndcg@10': 0.5098101473918983}
+{'w_demographic': 3.0, 'w_missing': 1.0, 'w_match': 0.5, 'graph_only_ndcg@10': 0.16560152987593538, 'hybrid_ndcg@10': 0.5093109672690885}
+{'w_demographic': 3.0, 'w_missing': 1.0, 'w_match': 1.0, 'graph_only_ndcg@10': 0.17019719388476104, 'hybrid_ndcg@10': 0.5115369607783803}
+{'w_demographic': 3.0, 'w_missing': 1.0, 'w_match': 2.0, 'graph_only_ndcg@10': 0.15727413950928715, 'hybrid_ndcg@10': 0.515639126251709}
+{'w_demographic': 4.5, 'w_missing': 0.25, 'w_match': 0.5, 'graph_only_ndcg@10': 0.15044370593721945, 'hybrid_ndcg@10': 0.5006267887088053}
+{'w_demographic': 4.5, 'w_missing': 0.25, 'w_match': 1.0, 'graph_only_ndcg@10': 0.15383148577924682, 'hybrid_ndcg@10': 0.5093889264833327}
+{'w_demographic': 4.5, 'w_missing': 0.25, 'w_match': 2.0, 'graph_only_ndcg@10': 0.14201657530301767, 'hybrid_ndcg@10': 0.5068884879047295}
+{'w_demographic': 4.5, 'w_missing': 0.5, 'w_match': 0.5, 'graph_only_ndcg@10': 0.15683436041808788, 'hybrid_ndcg@10': 0.5095190695357852}
+{'w_demographic': 4.5, 'w_missing': 0.5, 'w_match': 1.0, 'graph_only_ndcg@10': 0.16193090319646994, 'hybrid_ndcg@10': 0.5087919528828866}
+{'w_demographic': 4.5, 'w_missing': 0.5, 'w_match': 2.0, 'graph_only_ndcg@10': 0.14787202349400758, 'hybrid_ndcg@10': 0.5132138974843495}
+{'w_demographic': 4.5, 'w_missing': 1.0, 'w_match': 0.5, 'graph_only_ndcg@10': 0.1674147150518177, 'hybrid_ndcg@10': 0.5105490682011445}
+{'w_demographic': 4.5, 'w_missing': 1.0, 'w_match': 1.0, 'graph_only_ndcg@10': 0.17179503614573308, 'hybrid_ndcg@10': 0.5137744012335849}
+{'w_demographic': 4.5, 'w_missing': 1.0, 'w_match': 2.0, 'graph_only_ndcg@10': 0.15902285658040835, 'hybrid_ndcg@10': 0.515635348628212}
+{
+  "grid_size": 27,
+  "hybrid_min": 0.49747337949234455,
+  "hybrid_max": 0.515639126251709,
+  "graph_min": 0.13165732721221043,
+  "graph_max": 0.17179503614573308,
+  "default_hybrid": 0.5077012182979295,
+  "default_rank_of_27": 16,
+  "heldout_tuned": 0.5106447742416005,
+  "heldout_default": 0.5077012182979295,
+  "heldout_difference": 0.0029435559436710736,
+  "wilcoxon_p": 0.5330617942890512,
+  "chosen_per_fold": [
+    [
+      3.0,
+      1.0,
+      2.0
+    ],
+    [
+      3.0,
+      1.0,
+      2.0
+    ],
+    [
+      4.5,
+      0.5,
+      2.0
+    ],
+    [
+      4.5,
+      1.0,
+      2.0
+    ],
+    [
+      3.0,
+      1.0,
+      2.0
+    ]
+  ]
+}
+finished

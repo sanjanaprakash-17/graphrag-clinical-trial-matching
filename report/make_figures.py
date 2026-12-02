@@ -64,20 +64,24 @@ axs[0].set_yticks(y); axs[0].set_yticklabels(ab["variant"], fontsize=8)
 axs[0].set_xlim(0, 0.3); axs[1].set_xlim(0.4, 0.58)
 fig.tight_layout(); save(fig, "fig_ablation.png"); plt.close(fig)
 
-# Fig 6: fusion-weight sensitivity
-sn = pd.read_csv(R / "results/sensitivity.csv")
-fig, axs = plt.subplots(1, 2, figsize=(8.2, 3.4), sharey=True)
-base = {"dense": per["dense"]["ndcg@10"].mean(), "rrf": per["bm25_dense_rrf"]["ndcg@10"].mean()}
-for ax, sysname, title, ref, refname, col in [
-        (axs[0], "dense+graph", "Dense + Graph (dense weight = 1 - w)", base["dense"], "Dense alone", COL["hybrid_graphrag"]),
-        (axs[1], "bm25+dense+graph", "BM25 + Dense + Graph (other weights = 1)", base["rrf"], "BM25 + Dense", COL["hybrid_bm25_dense_graph"])]:
-    d = sn[sn.system == sysname]
-    ax.plot(d.graph_weight, d["ndcg@10"], marker="o", color=col)
-    ax.axhline(ref, color="#333", ls="--", lw=1)
-    ax.text(d.graph_weight.max(), ref - 0.012, refname, fontsize=8, ha="right")
-    ax.set_title(title, fontsize=9); ax.set_xlabel("Graph weight w in the fusion")
-axs[0].set_ylabel("nDCG@10 (75 topics)")
-fig.tight_layout(); save(fig, "fig_sensitivity.png")
+# Fig 6: fusion-weight sensitivity (fine grid) with the explanatory measure
+fgp = R / "results/fusion_fine_grid.csv"
+if fgp.exists():
+    fg = pd.read_csv(fgp)
+    fig, axs = plt.subplots(1, 2, figsize=(8.4, 3.5))
+    base = {"dense": per["dense"]["ndcg@10"].mean(), "rrf": per["bm25_dense_rrf"]["ndcg@10"].mean()}
+    for ax, sysname, title, ref, refname, col, dflt in [
+            (axs[0], "dense+graph", "Dense + Graph (dense weight = 1 - w)", base["dense"], "Dense alone", COL["hybrid_graphrag"], 0.5),
+            (axs[1], "bm25+dense+graph", "BM25 + Dense + Graph (other weights = 1)", base["rrf"], "BM25 + Dense", COL["hybrid_bm25_dense_graph"], 1.0)]:
+        d = fg[fg.system == sysname]
+        ax.plot(d.graph_weight, d["ndcg@10"], marker="o", ms=3, color=col, label="nDCG@10")
+        ax.axhline(ref, color="#333", ls="--", lw=1); ax.text(d.graph_weight.min(), ref + 0.006, refname, fontsize=8)
+        ax.axvline(dflt, color="#999", ls=":", lw=1)
+        ax.set_title(title, fontsize=9); ax.set_xlabel("Graph weight w in the fusion"); ax.set_ylabel("nDCG@10 (75 topics)")
+        ax2 = ax.twinx(); ax2.plot(d.graph_weight, d["graph_top10_in_fused_top10"], color="#c0392b", lw=1.2, ls="-.", label="graph trials in fused top 10")
+        ax2.set_ylabel("Graph's own top-10 trials in fused top 10", color="#c0392b", fontsize=8); ax2.tick_params(axis="y", colors="#c0392b")
+        ax2.spines["top"].set_visible(False)
+    fig.tight_layout(); save(fig, "fig_sensitivity.png")
 
 # Fig 4: answer metrics
 am = pd.read_csv(R / "results/answer_metrics.csv").set_index("system")

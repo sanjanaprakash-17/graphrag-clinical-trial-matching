@@ -219,6 +219,33 @@ def build() -> dict:
     F["TH5"] = table(["System", "Fold", "Chosen fusion weight", "Chosen conflict weight", "Held-out nDCG@10 (tuned)", "Held-out nDCG@10 (default)"],
                      [[("Dense + Graph" if r.system == "dense_graph" else "BM25 + Dense + Graph"), int(r.fold), r.chosen_fusion_weight, r.chosen_conflict_weight,
                        f3(r.heldout_ndcg_tuned), f3(r.heldout_ndcg_default)] for _, r in cvf.iterrows()])
+
+    # ---- fine fusion grid (explains the sharp drop) and scoring-weight cross-validation
+    ff = R / "fusion_fine_grid.csv"
+    if ff.exists():
+        fg = pd.read_csv(ff)
+        for _, r in fg.iterrows():
+            tag = "dg" if r.system == "dense+graph" else "tw"
+            k = int(round(r.graph_weight * 100))
+            F[f"fg_{tag}_{k}"], F[f"gt_{tag}_{k}"] = f3(r["ndcg@10"]), f2(r["graph_top10_in_fused_top10"])
+        pl = fg[(fg.system == "dense+graph") & (fg.graph_weight >= 0.30 - 1e-9) & (fg.graph_weight <= 0.46 + 1e-9)]["ndcg@10"]
+        F["fg_dg_plateau_min"], F["fg_dg_plateau_max"] = f3(pl.min()), f3(pl.max())
+        F["TH6"] = table(["System", "Graph weight", "nDCG@10", "Graph top-10 trials in fused top 10"],
+                         [[("Dense + Graph" if r.system == "dense+graph" else "BM25 + Dense + Graph"), f"{r.graph_weight:.2f}", f3(r["ndcg@10"]),
+                           f2(r["graph_top10_in_fused_top10"])] for _, r in fg.iterrows()])
+    sw = R / "scoring_weight_cv.json"
+    if sw.exists():
+        c = json.loads(sw.read_text())
+        F["sw_hybrid_min"], F["sw_hybrid_max"] = f3(c["hybrid_min"]), f3(c["hybrid_max"])
+        F["sw_graph_min"], F["sw_graph_max"] = f3(c["graph_min"]), f3(c["graph_max"])
+        F["sw_default"], F["sw_default_rank"] = f3(c["default_hybrid"]), str(c["default_rank_of_27"])
+        F["sw_heldout_tuned"], F["sw_heldout_default"] = f3(c["heldout_tuned"]), f3(c["heldout_default"])
+        F["sw_heldout_diff"], F["sw_p"] = sg(c["heldout_difference"]), pv(c["wilcoxon_p"])
+        F["sw_heldout_cmp"] = "below" if c["heldout_difference"] < -0.0005 else ("above" if c["heldout_difference"] > 0.0005 else "level with")
+        swg = pd.read_csv(R / "scoring_weight_grid.csv")
+        F["TH7"] = table(["Age/sex penalty", "Missing penalty", "Match reward", "Graph-only nDCG@10", "Hybrid nDCG@10"],
+                         [[r.w_demographic, r.w_missing, r.w_match, f3(r["graph_only_ndcg@10"]), f3(r["hybrid_ndcg@10"])] for _, r in swg.iterrows()])
+
     F["cv_dg_chosen"] = ", ".join(sorted({str(x) for x in cvf[cvf.system == "dense_graph"].chosen_fusion_weight}))
     return F
 
@@ -233,6 +260,9 @@ def render(text: str) -> str:
     def rep(m):
         k = m.group(1)
         if k not in _CACHE:
+            import os
+            if os.environ.get("FACTS_ALLOW_PENDING") and (k.startswith("sw_") or k == "TH7"):
+                return "XX"   # preview builds only: the scoring-weight analysis has not finished yet
             raise KeyError(f"Unknown placeholder {{{{{k}}}}}")
         return _CACHE[k]
     return re.sub(r"\{\{([A-Za-z0-9_]+)\}\}", rep, text)
