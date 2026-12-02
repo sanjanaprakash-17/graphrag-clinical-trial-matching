@@ -37,7 +37,10 @@ h1.nobreak { page-break-before: avoid; }
 h2 { font-size: 14pt; margin: 18pt 0 6pt; page-break-after: avoid; }
 h3 { font-size: 12pt; margin: 12pt 0 4pt; page-break-after: avoid; }
 p { margin: 0 0 8pt; text-align: justify; }
-table { border-collapse: collapse; width: 100%; margin: 8pt 0 4pt; font-size: 9.5pt; page-break-inside: avoid; }
+table { border-collapse: collapse; width: 100%; margin: 8pt 0 4pt; font-size: 9.5pt; }
+tr { page-break-inside: avoid; }
+thead { display: table-header-group; }
+table + p { page-break-before: avoid; }
 th, td { border: 1px solid #888; padding: 3pt 5pt; vertical-align: top; text-align: left; }
 th { background: #e8edf3; }
 img { max-width: 100%; display: block; margin: 8pt auto 2pt; }
@@ -166,7 +169,7 @@ def build_html(pages: dict | None) -> str:
 </table>
 <div>Faculty of Computing, Mathematics, Engineering and Natural Sciences<br>Northeastern University London</div><div style="margin-top:6mm">December 2026</div></div>"""
     body.append(cover)
-    decl = '<h1 class="nobreak">Declaration</h1>' + to_html(render_facts((HERE / "00_declaration.md").read_text(encoding="utf-8"))) + "<p>Signed: Sanjana Prakash &nbsp;&nbsp;&nbsp; Date: December 2026</p>"
+    decl = '<h1 class="nobreak">Declaration</h1>' + to_html(render_facts((HERE / "00_declaration.md").read_text(encoding="utf-8")))
     body.append(decl)
     abstract = to_html(render_facts((HERE / "00_abstract.md").read_text(encoding="utf-8")))
     body.append('<h1>Abstract</h1>' + abstract)
