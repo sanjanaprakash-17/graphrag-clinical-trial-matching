@@ -82,3 +82,5 @@ into a running database.
 
 ## Presentation
 `presentation/Dissertation_Presentation.pptx` (interactive slides: menu, Home/Back/Next buttons, clickable question menu with backup slides) and `presentation/Presenter_Script.docx` / `.pdf` (what to say on each slide).
+
+`Dissertation_editable.docx` is the same report as `Dissertation.pdf` in an editable Word format (built by `report/build_docx.py`).
